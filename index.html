@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>시그널그룹 광고 링크 관리</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/ad-hub.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div><p class="eyebrow">SIGNAL GROUP · AD DIRECTORY</p><h1>광고 링크 관리</h1></div>
+      <p>직원과 광고 매체를 선택해 운영 페이지를 확인하고, 직원에게 전달할 짧은 링크를 복사할 수 있습니다.</p>
+    </header>
+    <section class="panel filters" aria-label="광고 검색 조건">
+      <input id="search" type="search" placeholder="광고명·직원·출처코드 검색" aria-label="광고 검색">
+      <select id="owner" aria-label="담당자"><option value="">담당자 전체</option></select>
+      <select id="channel" aria-label="광고 매체"><option value="">매체 전체</option></select>
+      <select id="type" aria-label="접수 구분"><option value="">접수 전체</option></select>
+    </section>
+    <div class="summary"><strong id="campaignCount"></strong><span>담당확인 항목은 직원 확인 후 확정합니다.</span></div>
+    <section id="campaignGrid" class="grid" aria-live="polite"></section>
+    <aside class="notice">이 목록은 운영 관리를 위한 페이지입니다. Telegram Bot Token·Chat ID·직원 이메일은 광고 HTML에 넣지 않고 서버 설정에서만 관리합니다.</aside>
+  </main>
+  <script src="campaigns.js"></script>
+  <script src="assets/ad-hub.js"></script>
+</body>
+</html>

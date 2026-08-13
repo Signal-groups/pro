@@ -1,0 +1,9 @@
+# 운영자 전용 자료: 직원 이메일, Telegram Chat ID, Apps Script 관리 파일
+operations/
+
+# 로컬 기록과 운영체제 임시 파일
+*.log
+Thumbs.db
+.DS_Store
+desktop.ini
+
