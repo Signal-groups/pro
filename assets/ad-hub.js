@@ -42,7 +42,7 @@ function render() {
           <span class="tag ${item.status === '담당확인' ? 'warn' : ''}">${escapeHtml(item.status)}</span>
         </div>
         <h2>${escapeHtml(item.title)}</h2>
-        <div class="codes"><span>공개 주소: https://signal-groups.github.io/pro/${escapeHtml(item.shortId)}/</span><span>출처: ${escapeHtml(item.sourceCode || '확인 필요')}</span></div>
+        <div class="codes"><span>공개 주소: ${escapeHtml(absoluteUrl(item))}</span><span>출처: ${escapeHtml(item.sourceCode || '확인 필요')}</span></div>
       </div>
       <div class="actions">
         <a href="${escapeHtml(item.path)}" target="_blank" rel="noopener">페이지 보기</a>

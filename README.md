@@ -45,7 +45,7 @@
 - 김영은: `kye-01`, `kye-02` …
 - 시그널 공용: `sg-01`, `sg-02` …
 
-실제 공개 주소 예시: `https://signal-groups.github.io/pro/bjw-01/`
+실제 공개 주소 예시: `https://signal-ad.jinwoo8506.workers.dev/bjw-01/`
 
 ## 새 광고를 추가할 때
 

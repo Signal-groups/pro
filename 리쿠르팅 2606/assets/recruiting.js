@@ -1,4 +1,4 @@
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxfG3_3-BShzdr9x1dqZW9Pnh0bF4h54pGWH4s8A6yBXlMC_RnLcNtlmQt6IS7ECloX/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxSI6a82YhBdLoE3lekYihAt2B-MU0bwFUQM5qOb9Lwn8IquOjpa2sdn9SahPjkEics/exec";
 const TELEGRAM_TOKEN = ""; // 직접 Telegram 전송 비활성화: Apps Script에서 전송
 const TELEGRAM_CHAT_ID = "8712434989";
 const EXTRA_EMAILS = "jw20371035@gmail.com, jinwoo8506@gmail.com, kye1004s7@gmail.com";

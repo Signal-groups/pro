@@ -775,7 +775,7 @@ document.getElementById('cf').addEventListener('submit',async function(e){
   const b=document.getElementById('sbtn');
   b.disabled=true;b.textContent='접수 중...';
   const d={type:'CJ GA 입사문의',name:document.getElementById('fn').value,phone:document.getElementById('fp').value,career:document.querySelector('[name="career"]').value,memo:document.querySelector('[name="memo"]').value,date:new Date().toLocaleString('ko-KR')};
-  try{await fetch('https://script.google.com/macros/s/AKfycbyTNexrJjDSMhVQCRCAU3uVtXtMuASQgfXXMw_CyicLG7pvI9XhDUCnN2-cTp2MjsMS/exec',{method:'POST',mode:'no-cors',body:JSON.stringify(d),headers:{'Content-Type':'text/plain'}});}catch(e){}
+  try{await fetch('https://script.google.com/macros/s/AKfycbxSI6a82YhBdLoE3lekYihAt2B-MU0bwFUQM5qOb9Lwn8IquOjpa2sdn9SahPjkEics/exec',{method:'POST',mode:'no-cors',body:JSON.stringify(d),headers:{'Content-Type':'text/plain'}});}catch(e){}
   document.getElementById('modal').classList.add('show');
   this.reset();b.disabled=false;b.textContent='상담 신청하기 — 배진우 팀장에게 바로 접수';
 });

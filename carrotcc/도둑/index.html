@@ -79,7 +79,7 @@
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()});
     var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting)entry.target.classList.add('is-visible')})},{threshold:.14});
     document.querySelectorAll('.reveal').forEach(function(el){observer.observe(el)});
-    var SCRIPT_URL='https://script.google.com/macros/s/AKfycbxfG3_3-BShzdr9x1dqZW9Pnh0bF4h54pGWH4s8A6yBXlMC_RnLcNtlmQt6IS7ECloX/exec';
+    var SCRIPT_URL='https://script.google.com/macros/s/AKfycbxSI6a82YhBdLoE3lekYihAt2B-MU0bwFUQM5qOb9Lwn8IquOjpa2sdn9SahPjkEics/exec';
     var EXTRA_EMAILS=['jw20371035@gmail.com','jinwoo8506@gmail.com','kye1004s7@gmail.com'].join(', ');
     var form=document.getElementById('leadForm');
     var submitBtn=form.querySelector('.form-button');

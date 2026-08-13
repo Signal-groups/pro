@@ -395,7 +395,7 @@ footer{padding:32px 20px 100px;background:#15102a;color:#b7aed1;font-size:12px;t
   });
 
   // 실제 전송 API 연결 지점 (Google Apps Script). 다른 전송 방식으로 교체 시 이 함수만 수정하면 됩니다.
-  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbx_acqxXYQmUY9n-TgsVYBXscE0o3iq4VGQh1dC7opSAqhtbJZhCdy8kRYFqZB_-T8Now/exec';
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxSI6a82YhBdLoE3lekYihAt2B-MU0bwFUQM5qOb9Lwn8IquOjpa2sdn9SahPjkEics/exec';
   async function submitLead(payload) {
     return fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(payload) });
   }

@@ -536,7 +536,7 @@ document.getElementById('consentCheck').addEventListener('change',function(){
 
 // 배진우 "현명한 보험" 개인 페이지와 동일한 Apps Script 사용
 // (이메일 jinwoo8506@gmail.com + 텔레그램을 서버에서 함께 발송)
-var SCRIPT_URL='https://script.google.com/macros/s/AKfycbx_acqxXYQmUY9n-TgsVYBXscE0o3iq4VGQh1dC7opSAqhtbJZhCdy8kRYFqZB_-T8Now/exec';
+var SCRIPT_URL='https://script.google.com/macros/s/AKfycbxSI6a82YhBdLoE3lekYihAt2B-MU0bwFUQM5qOb9Lwn8IquOjpa2sdn9SahPjkEics/exec';
 
 function sendLead(data){
   return fetch(SCRIPT_URL,{method:'POST',body:JSON.stringify(data)}).catch(function(){});
