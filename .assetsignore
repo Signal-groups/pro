@@ -1,0 +1,14 @@
+.git/
+operations/
+tools/
+templates/
+*.md
+*.cmd
+*.ps1
+.gitignore
+.assetsignore
+wrangler.jsonc
+Thumbs.db
+desktop.ini
+.DS_Store
+

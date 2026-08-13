@@ -19,3 +19,4 @@
 
 스크립트는 GitHub Token이나 Telegram Bot Token 형태의 문자열을 발견하면 업로드를 중단합니다. 강제 푸시는 사용하지 않습니다.
 
+GitHub에 업로드되면 Cloudflare Workers가 `wrangler.jsonc` 설정을 읽어 정적 홈페이지로 자동 배포합니다. `.assetsignore`에 포함된 운영 문서와 도구는 Cloudflare 공개 사이트에 배포되지 않습니다.
