@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>대표 페이지 다운로드</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/file-catalog.css">
+</head>
+<body>
+  <main class="shell">
+    <nav><a href="index.html">← 운영 페이지 관리</a><a href="examples.html">예시 화면</a><a href="guide.html">DB 연결 가이드</a></nav>
+    <header><div><p class="eyebrow">CURATED · NO DUPLICATES</p><h1>대표 페이지 다운로드</h1></div><p>연결된 하위 페이지는 중복으로 표시하지 않습니다. 직원별 대표 홈페이지와 독립 캠페인만 확인하고 내려받을 수 있습니다.</p></header>
+    <section class="filters" aria-label="파일 검색 조건">
+      <input id="fileSearch" type="search" placeholder="대표 페이지·담당자·캠페인 검색" aria-label="페이지 검색">
+      <select id="fileProject" aria-label="프로젝트"><option value="">프로젝트 전체</option></select>
+      <select id="filePurpose" aria-label="목적"><option value="">목적 전체</option></select>
+      <select id="fileChannel" aria-label="채널"><option value="">채널 전체</option></select>
+      <select id="fileOwner" aria-label="담당자"><option value="">담당자 전체</option></select>
+    </section>
+    <div class="summary"><strong id="fileCount"></strong><span>직원 홈페이지의 상담·채용·교육 하위 페이지는 대표 홈페이지에 포함됩니다.</span></div>
+    <section id="fileGrid" class="grid" aria-live="polite"></section>
+  </main>
+  <script src="file-catalog.js"></script>
+  <script src="examples.js"></script>
+  <script src="assets/file-catalog.js"></script>
+</body>
+</html>

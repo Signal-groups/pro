@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Google Sheet DB 연결 쉬운 가이드</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <style>
+    :root{--navy:#15233f;--gold:#c9a96e;--paper:#f6f4ef;--ink:#172033;--muted:#687386;--line:#d9dde5;--white:#fff;--green:#17644f}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Pretendard Variable','Pretendard',sans-serif}.wrap{width:min(980px,calc(100% - 32px));margin:auto}.top{padding:18px 0;border-bottom:1px solid var(--line);background:#fff}.top .wrap{display:flex;justify-content:space-between;gap:12px;align-items:center}.top a{color:var(--navy);font-weight:900;text-decoration:none}.top-links{display:flex;gap:14px}.hero{padding:64px 0 48px}.eyebrow{margin:0 0 10px;color:#8a6428;font-size:13px;font-weight:900;letter-spacing:.12em}.hero h1{max-width:760px;margin:0;font-size:clamp(34px,6vw,64px);line-height:1.06;letter-spacing:-.055em}.hero p{max-width:720px;margin:20px 0 0;color:var(--muted);font-size:18px;line-height:1.75}.downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid var(--navy);background:var(--navy);color:#fff;text-decoration:none;font:900 14px inherit;cursor:pointer}.button.secondary{background:#fff;color:var(--navy)}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 42px}.flow div{padding:18px;background:#fff;border-top:4px solid var(--gold);font-weight:900;line-height:1.5}.flow span{display:block;margin-bottom:7px;color:var(--gold);font-size:12px}.section{padding:38px 0;border-top:1px solid var(--line)}.section h2{margin:0 0 18px;font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}.section>p{color:var(--muted);line-height:1.75}.page-types{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.page-type{padding:18px;background:#fff;border:1px solid var(--line)}.page-type b{display:block;margin-bottom:8px;color:var(--navy)}.page-type p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}.page-type code{display:block;margin-top:12px;color:#8a6428}.steps{display:grid;gap:14px}.step{display:grid;grid-template-columns:54px 1fr;gap:18px;padding:24px;background:#fff;border:1px solid var(--line)}.number{display:grid;place-items:center;width:46px;height:46px;background:var(--navy);color:#fff;font-weight:900}.step h3{margin:1px 0 9px;font-size:20px}.step p,.step li{color:var(--muted);line-height:1.7}.step ul,.step ol{margin:8px 0 0;padding-left:20px}.code{display:block;margin-top:12px;padding:13px;background:#f1f3f6;border:1px solid var(--line);font-family:Consolas,monospace;font-size:13px;overflow-wrap:anywhere}.tip{margin-top:18px;padding:18px 20px;border-left:4px solid var(--gold);background:#fff}.tip strong{color:var(--navy)}.prompt-list{display:grid;gap:14px}.prompt-card{background:#fff;border:1px solid var(--line)}.prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}.prompt-head h3{margin:0;font-size:18px}.copy-prompt{min-height:36px;padding:0 12px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:800 12px inherit;cursor:pointer}.prompt-card pre{margin:0;padding:18px;max-height:330px;overflow:auto;background:#f1f3f6;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.75 Consolas,'Malgun Gothic',monospace}.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.checklist div{padding:16px;background:#fff;border:1px solid var(--line)}.checklist div:before{content:'✓';display:inline-grid;place-items:center;width:24px;height:24px;margin-right:9px;background:#e8f5f0;color:var(--green);font-weight:900}.footer{padding:30px 0 60px;color:var(--muted);font-size:13px}@media(max-width:720px){.hero{padding-top:44px}.flow,.page-types{grid-template-columns:1fr 1fr}.step{grid-template-columns:1fr}.checklist{grid-template-columns:1fr}.top .wrap{align-items:flex-start;flex-direction:column}.downloads .button{width:100%}.prompt-head{align-items:flex-start;flex-direction:column}.copy-prompt{width:100%}}@media print{.top,.downloads,.copy-prompt{display:none!important}body{background:#fff}.hero{padding-top:20px}.section{break-inside:avoid}.prompt-card pre{max-height:none}.footer{padding-bottom:0}}
+  </style>
+</head>
+<body>
+  <nav class="top"><div class="wrap"><a href="index.html">← 운영 페이지 관리</a><div class="top-links"><a href="examples.html">예시 화면</a><a href="files.html">대표 페이지 받기</a></div></div></nav>
+  <header class="hero"><div class="wrap"><p class="eyebrow">DOWNLOAD · CONNECT · TEST</p><h1>랜딩페이지 신청을<br>시트와 이메일로 연결하기</h1><p>HTML 폼 파일과 Apps Script 파일을 내려받아 그대로 시작할 수 있습니다. 고객 신청은 Google Sheet에 쌓이고 지정한 이메일로 새 접수 알림이 전송됩니다.</p><div class="downloads"><a class="button" href="downloads/google-sheet-email-form.html" download>① HTML 폼 받기</a><a class="button secondary" href="downloads/google-apps-script-db-email.gs" download>② Apps Script 받기</a><a class="button secondary" href="guide.html" download="Google-Sheet-DB-연결-가이드.html">가이드 HTML 받기</a><button class="button secondary" type="button" onclick="window.print()">PDF로 저장하기</button></div></div></header>
+  <main class="wrap">
+    <section class="flow" aria-label="데이터 처리 흐름"><div><span>01 LANDING</span>고객이 HTML 폼 제출</div><div><span>02 APPS SCRIPT</span>입력값 확인 및 처리</div><div><span>03 GOOGLE SHEET</span>신청DB 행 자동 저장</div><div><span>04 EMAIL</span>담당자에게 알림 전송</div></section>
+    <section class="section"><h2>먼저 페이지 목적을 고르세요</h2><p>같은 Apps Script를 사용해도 페이지 목적에 따라 보여줄 내용과 저장할 항목이 달라집니다. <a href="examples.html">배진우·고정윤·박주완 예시 화면</a>에서 원하는 구성을 먼저 고르세요.</p><div class="page-types"><article class="page-type"><b>개인 홈페이지</b><p>소개와 신뢰 정보를 보여주고 상담·채용 페이지로 연결합니다.</p><code>source: homepage</code></article><article class="page-type"><b>고객 DB 수집</b><p>이름, 연락처, 관심분야, 동의를 받아 상담 담당자에게 알립니다.</p><code>source: customer-db</code></article><article class="page-type"><b>리쿠르팅</b><p>경력, 희망지역, 연락처, 동의를 받아 후보자 시트에 저장합니다.</p><code>source: recruit</code></article><article class="page-type"><b>광고·안내</b><p>자료와 서비스를 설명한 뒤 자료 신청 또는 상담 폼으로 연결합니다.</p><code>source: info-ad</code></article></div></section>
+    <section class="section"><h2>5단계 연결 방법</h2><div class="steps">
+      <article class="step"><div class="number">1</div><div><h3>새 Google Sheet 만들기</h3><p>Google Drive에서 새 스프레드시트를 만들고 이름을 알아보기 쉽게 정합니다. 예: <b>시니어케어 DB</b>, <b>리쿠르팅 신청DB</b>.</p></div></article>
+      <article class="step"><div class="number">2</div><div><h3>Apps Script 코드 붙여넣기</h3><ol><li>시트 메뉴에서 <b>확장 프로그램 → Apps Script</b>를 엽니다.</li><li>기존 코드를 지우고 위에서 받은 <b>google-apps-script-db-email.gs</b> 내용을 붙여넣습니다.</li><li>저장합니다.</li></ol></div></article>
+      <article class="step"><div class="number">3</div><div><h3>알림받을 이메일 설정</h3><ol><li>Apps Script 왼쪽의 <b>프로젝트 설정</b>을 엽니다.</li><li><b>스크립트 속성</b>에 새 속성을 추가합니다.</li><li>속성 이름은 <b>NOTIFY_EMAIL</b>, 값은 알림받을 이메일 주소를 입력합니다.</li></ol><span class="code">NOTIFY_EMAIL = manager@example.com</span></div></article>
+      <article class="step"><div class="number">4</div><div><h3>웹 앱으로 배포하기</h3><ol><li><b>배포 → 새 배포 → 웹 앱</b>을 선택합니다.</li><li>실행 사용자는 본인, 접근 권한은 외부 랜딩페이지에서 호출 가능한 범위로 설정합니다.</li><li>배포 후 생성된 <b>/exec</b> 주소를 복사합니다.</li></ol></div></article>
+      <article class="step"><div class="number">5</div><div><h3>HTML에 주소 넣고 테스트하기</h3><ol><li>받은 <b>google-sheet-email-form.html</b>을 메모장이나 코드 편집기로 엽니다.</li><li>아래 문구를 찾아 복사한 <b>/exec</b> 주소로 교체합니다.</li><li>HTML을 저장하고 브라우저에서 열어 테스트 신청을 보냅니다.</li></ol><span class="code">PASTE_YOUR_APPS_SCRIPT_EXEC_URL_HERE</span></div></article>
+    </div><aside class="tip"><strong>중요:</strong> 이메일 주소는 공개 HTML에 넣지 않고 Apps Script의 스크립트 속성에만 저장합니다. 개인정보 동의 체크는 사용자가 직접 선택하게 유지합니다.</aside></section>
+    <section class="section"><h2>실제 Google Forms를 쓰는 경우</h2><p>별도 HTML 디자인이 필요 없다면 Google Forms 자체를 사용해도 됩니다. Forms의 <b>응답</b> 탭에서 스프레드시트를 연결하고, 더보기 메뉴에서 <b>새 응답에 대한 이메일 알림 받기</b>를 켭니다. 이 방식은 가장 간단하지만 랜딩페이지 디자인 자유도는 낮습니다.</p></section>
+    <section class="section"><h2>GPT에 복사해서 사용하는 프롬프트</h2><p>아래 예시에서 대괄호 부분만 자신의 정보로 바꾼 뒤 ChatGPT나 다른 코딩 GPT에 붙여넣으면 됩니다. 고객 실데이터, 비밀번호, 토큰은 프롬프트에 넣지 마세요.</p><div class="prompt-list">
+      <article class="prompt-card"><div class="prompt-head"><h3>기존 랜딩페이지에 DB 연결</h3><button class="copy-prompt" type="button">프롬프트 복사</button></div><pre><code>첨부한 HTML 랜딩페이지의 디자인과 기존 기능은 유지하면서 신청 폼을 Google Sheet에 연결해줘.
+
+요구사항:
+1. 이름, 연락처, 지역, 문의내용, 개인정보 동의 여부를 전송한다.
+2. 아래 Google Apps Script 웹 앱 주소로 JSON POST한다.
+   [여기에 /exec 주소]
+3. source 값은 [프로젝트-목적-채널 코드]로 고정한다.
+4. 개인정보 동의가 없으면 제출되지 않게 한다.
+5. 전송 중, 성공, 실패 상태를 화면에 표시한다.
+6. 이메일 주소나 비밀 토큰은 HTML에 넣지 않는다.
+7. 모바일에서도 정상 작동하게 한다.
+
+수정된 전체 HTML 코드와 변경 위치 설명을 함께 제공해줘.</code></pre></article>
+      <article class="prompt-card"><div class="prompt-head"><h3>Google Sheet + 이메일 Apps Script 생성</h3><button class="copy-prompt" type="button">프롬프트 복사</button></div><pre><code>Google Apps Script로 랜딩페이지 신청 DB 수집 코드를 만들어줘.
+
+요구사항:
+1. doPost(e)로 JSON과 일반 form 데이터를 모두 받는다.
+2. 연결된 Google Sheet의 '신청DB' 시트에 접수일시, 이름, 연락처, 지역, 문의내용, 출처, 페이지주소, 처리상태를 저장한다.
+3. 시트가 없으면 만들고 제목 행도 자동 생성한다.
+4. 개인정보 동의값이 true가 아니면 저장하지 않는다.
+5. 스프레드시트 수식 삽입 공격을 방지한다.
+6. Script Properties의 NOTIFY_EMAIL 주소로 MailApp 이메일 알림을 보낸다.
+7. 이메일 주소는 코드에 직접 쓰지 않는다.
+8. 성공과 실패를 JSON으로 반환한다.
+
+Code.gs 전체 코드와 웹 앱 배포 순서를 초보자 기준으로 설명해줘.</code></pre></article>
+      <article class="prompt-card"><div class="prompt-head"><h3>실제 Google Forms 이메일 알림 확장</h3><button class="copy-prompt" type="button">프롬프트 복사</button></div><pre><code>Google Forms 응답이 제출될 때 담당자에게 상세 이메일을 보내는 Apps Script를 만들어줘.
+
+폼 질문 제목:
+- 이름
+- 연락처
+- 지역
+- 문의내용
+- 개인정보 수집·이용 동의
+
+요구사항:
+1. 연결된 응답 스프레드시트의 onFormSubmit 설치형 트리거를 사용한다.
+2. Script Properties의 NOTIFY_EMAIL로 알림을 보낸다.
+3. 이메일 제목에 응답자 이름을 표시한다.
+4. 이메일 본문에 각 질문과 답변, 응답 시각, 응답 시트 주소를 넣는다.
+5. 질문이 비어 있어도 오류가 나지 않게 한다.
+6. 트리거 생성 방법과 테스트 방법을 함께 설명한다.
+
+Code.gs 전체 코드를 제공해줘.</code></pre></article>
+      <article class="prompt-card"><div class="prompt-head"><h3>전송 오류 점검</h3><button class="copy-prompt" type="button">프롬프트 복사</button></div><pre><code>첨부한 HTML과 Google Apps Script에서 신청 정보가 시트에 저장되지 않는 원인을 점검해줘.
+
+다음을 순서대로 확인해줘:
+1. HTML의 /exec 주소와 POST 방식
+2. 요청 필드명과 Apps Script에서 읽는 필드명
+3. 개인정보 동의값 형식
+4. 웹 앱 실행 사용자와 접근 권한
+5. 새 버전 재배포 여부
+6. Apps Script 실행 로그와 오류 처리
+7. 이메일 발송 권한 및 일일 한도
+
+문제 원인, 수정 코드, 다시 테스트하는 순서를 구분해서 알려줘. 실제 개인정보나 토큰을 출력하지 마.</code></pre></article>
+    </div></section>
+    <section class="section"><h2>배포 전 확인</h2><div class="checklist"><div>테스트 신청이 시트에 저장됨</div><div>알림 이메일이 정상 도착함</div><div>동의하지 않으면 제출되지 않음</div><div>휴대폰에서도 입력과 버튼이 정상임</div><div>HTML에 이메일·토큰이 없음</div><div>Apps Script 주소가 /exec로 끝남</div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap">이 가이드는 간단한 랜딩페이지 DB 수집용입니다. 대량 접수, 직원별 자동 배정, 재전송 관리가 필요하면 중앙 접수 시스템을 사용합니다.</div></footer>
+  <script>document.querySelectorAll('.copy-prompt').forEach(function(button){button.addEventListener('click',async function(){var text=button.closest('.prompt-card').querySelector('code').textContent.trim();await navigator.clipboard.writeText(text);var original=button.textContent;button.textContent='복사됨';setTimeout(function(){button.textContent=original;},1200);});});</script>
+</body>
+</html>

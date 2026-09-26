@@ -11,16 +11,19 @@
 <body>
   <main class="shell">
     <header class="header">
-      <div><p class="eyebrow">SIGNAL GROUP · AD DIRECTORY</p><h1>광고 링크 관리</h1></div>
-      <p>직원과 광고 매체를 선택해 운영 페이지를 확인하고, 직원에게 전달할 짧은 링크를 복사할 수 있습니다.</p>
+      <div><p class="eyebrow">SIGNAL GROUP · AD DIRECTORY</p><h1>운영 페이지 관리</h1></div>
+      <div class="header-tools"><p>프로젝트, 목적, 채널 순서로 페이지를 찾고 공개 주소를 복사하거나 HTML 원본을 받을 수 있습니다.</p><div class="quick-nav"><a href="examples.html">예시 화면 보기</a><a href="files.html">대표 페이지 받기</a><a href="guide.html">DB 연결 쉬운 가이드</a></div></div>
     </header>
+    <section class="representative" aria-label="대표 공개 주소"><div><span>대표 URL</span><strong id="representativeUrl">https://signal-ad.jinwoo8506.workers.dev/</strong></div><button id="copyRepresentative" type="button">대표 주소 복사</button></section>
     <section class="panel filters" aria-label="광고 검색 조건">
-      <input id="search" type="search" placeholder="광고명·직원·출처코드 검색" aria-label="광고 검색">
+      <input id="search" type="search" placeholder="페이지명·프로젝트·담당자·출처코드 검색" aria-label="페이지 검색">
+      <select id="project" aria-label="프로젝트"><option value="">프로젝트 전체</option></select>
+      <select id="purpose" aria-label="목적"><option value="">목적 전체</option></select>
       <select id="owner" aria-label="담당자"><option value="">담당자 전체</option></select>
       <select id="channel" aria-label="광고 매체"><option value="">매체 전체</option></select>
       <select id="type" aria-label="접수 구분"><option value="">접수 전체</option></select>
     </section>
-    <div class="summary"><strong id="campaignCount"></strong><span>담당확인 항목은 직원 확인 후 확정합니다.</span></div>
+    <div class="summary"><strong id="campaignCount"></strong><span>분류 기준: 프로젝트 → 목적 → 채널</span></div>
     <section id="campaignGrid" class="grid" aria-live="polite"></section>
     <aside class="notice">이 목록은 운영 관리를 위한 페이지입니다. Telegram Bot Token·Chat ID·직원 이메일은 광고 HTML에 넣지 않고 서버 설정에서만 관리합니다.</aside>
   </main>

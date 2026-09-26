@@ -27,15 +27,45 @@
 | `kojy` | 고정윤 개인 홈페이지 | 고정윤 |
 | `carrotcc` | 당근광고 춘천 | 김영은 |
 | `carrotwj` | 당근광고 원주 | 배진우 |
-| `cjon` | CJ 리쿠르팅 | 배진우 |
 | `check06` | 보험점검 카드형 페이지 | 배진우 |
 | `standard` | 보험의 기준 미팅신청 | 공용 |
-| `recruit-park` | 박주완 CJ 광고 | 박주완 |
 | `jinwoo-landing` | 배진우 광고·랜딩 모음 | 배진우/박주완 |
 | `signalad` | 시그널그룹 공용 광고 | 공용 |
 | `trip` | 여행 리쿠르팅 | 공용 |
 
-`ad/index.html`은 광고 관리 화면이고, `ad/campaigns.js`가 광고명·담당자·출처코드·실제 파일 경로를 관리합니다. 고정 배포 링크 목록은 `ad/깃허브_통합_링크표.md`에서 확인합니다.
+독립 저장소까지 포함한 공식 프로젝트 위치는 `projects/README.md`에서 확인합니다. 실제 소스를 중앙 저장소에 다시 복사하지 않고, 중앙 허브에서 공개주소·HTML 다운로드·GitHub 원본 폴더를 연결합니다.
+
+## 중앙 접수 v3 분류
+
+- 시니어 돌봄비 자료 및 고객 DB: `intake_type=senior_db`, `source_code=BJW-SENIOR-DB-001`
+- 지역별 시니어케어 컨설턴트 지원: `intake_type=senior_consultant`, `source_code=BJW-SENIOR-CONSULTANT-001`
+- 지역 정보: `region`과 `ad_region`에 함께 전송
+- 광고 채널: URL의 `source` 또는 `utm_source`
+- 캠페인: URL의 `campaign` 또는 `utm_campaign`
+
+로컬 배포 준비본은 `operations/google-apps-script/Code-v3.gs`에 보관합니다. Apps Script에 적용한 뒤 `setupSheetsV3()`, `setupNewSourceCatalogV3()`, `validateSetupV3()` 순서로 실행합니다.
+
+`ad/index.html`은 공개 운영 페이지 관리 화면이고, `ad/campaigns.js`가 프로젝트·목적·채널·담당자·출처코드·실제 파일 경로를 관리합니다. 각 카드에서 공개 주소를 복사하고 랜딩페이지 HTML을 내려받을 수 있습니다. 고정 배포 링크 목록은 `ad/깃허브_통합_링크표.md`에서 확인합니다.
+
+`ad/examples.html`은 배진우·고정윤·박주완의 대표 홈페이지와 시니어케어, 당근광고, 보험점검 캠페인을 프로젝트·목적·채널별로 보여주는 공개 예시관입니다. 직원 홈페이지 안에서 연결되는 상담·채용·교육 페이지는 따로 중복 표시하지 않습니다. 예시를 바로 열거나 주소를 복사하고 HTML을 내려받을 수 있으며, `ad/files.html`도 같은 대표 페이지만 간단히 제공합니다.
+
+- 시니어케어 당근 모집: `senior-care/recruit/carrot/index.html`
+- 장기요양 안내책자 DB수집: `senior-care/db-guide/index.html`
+- 지역 당근 보험점검: `carrotwj`, `carrotcc`, `당근광고/이천`
+- 보험점검 추가 예시: `check06`, `signalad/건강검진 랜딩`, `signalad/보험상담 랜딩down`
+
+분류 순서는 아래 기준을 사용합니다.
+
+1. 프로젝트: 시그널, 시니어케어, 굿피플 등
+2. 목적: 리쿠르팅, DB생성, 개인 홈페이지, 공식 홈페이지 등
+3. 채널: 당근, 인스타그램, 전단, 랜딩페이지 등
+
+업로드 기능은 제공하지 않습니다. 새 파일 등록과 배포는 운영자가 저장소에서 관리하고, 방문자는 공개 링크 복사·페이지 확인·HTML 다운로드만 할 수 있습니다.
+
+`ad/guide.html`은 Google Sheet DB 저장과 이메일 알림 연결을 처음 설정하는 사용자를 위한 공개 가이드입니다. 웹에서 바로 읽고, 가이드 HTML을 내려받거나 브라우저 인쇄 기능으로 PDF 저장할 수 있습니다. 아래 범용 파일은 기존 직원 정보나 운영용 비밀값을 포함하지 않습니다.
+
+- `downloads/google-sheet-email-form.html`: 다운로드 후 수정해 사용하는 기본 신청 폼
+- `downloads/google-apps-script-db-email.gs`: 신청DB 저장과 이메일 알림용 Apps Script
 
 독립 저장소에서는 고객 전달 주소를 직원 이니셜과 순번으로 관리합니다.
 

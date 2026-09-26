@@ -7,3 +7,6 @@ Thumbs.db
 .DS_Store
 desktop.ini
 
+# 브라우저 검증 프로필과 임시 산출물
+tmp/
+
