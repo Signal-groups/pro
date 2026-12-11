@@ -6,11 +6,23 @@
   const EXTRA_EMAILS = 'jw20371035@gmail.com, jinwoo8506@gmail.com, kye1004s7@gmail.com';
   const form = document.getElementById('leadForm');
   const phone = form.elements.phone;
+  const privacy = form.elements.privacy;
   const status = form.querySelector('.form-status');
   const submit = form.querySelector('[type="submit"]');
   const privacyModal = document.getElementById('privacyModal');
   const successModal = document.getElementById('successModal');
   let submitting = false;
+
+  const updateSubmitState = () => {
+    const agreed = privacy.checked;
+    submit.disabled = submitting || !agreed;
+    submit.setAttribute('aria-disabled', String(!agreed));
+    if (!submitting) {
+      submit.innerHTML = agreed
+        ? '지금 바로 지원하기 <span>›</span>'
+        : '정보 동의 후 지원하기 <span>›</span>';
+    }
+  };
 
   const openModal = modal => {
     modal.classList.add('open');
@@ -23,6 +35,10 @@
     phone.value = digits.length > 7
       ? `${digits.slice(0, 3)}-${digits.slice(3, 7)}-${digits.slice(7)}`
       : digits.length > 3 ? `${digits.slice(0, 3)}-${digits.slice(3)}` : digits;
+  });
+  privacy.addEventListener('change', () => {
+    status.textContent = '';
+    updateSubmitState();
   });
 
   document.getElementById('privacyOpen').addEventListener('click', () => openModal(privacyModal));
@@ -56,9 +72,6 @@
     const payload = {
       schema_version: '3.0',
       source_code: SOURCE_CODE,
-      intake_type: 'medicare_consultant',
-      project_type: 'medicare',
-      lead_type: 'consultant',
       formType: 'recruit',
       page_id: 'medicare-consultant-recruit-2026',
       page_type: 'RECRUIT',
@@ -90,14 +103,15 @@
         body: JSON.stringify(payload)
       });
       form.reset();
+      updateSubmitState();
       openModal(successModal);
     } catch (error) {
       status.textContent = '접수 중 문제가 발생했습니다. 잠시 후 다시 시도해 주세요.';
       status.style.color = '#c83245';
     } finally {
       submitting = false;
-      submit.disabled = false;
-      submit.innerHTML = '지원 접수하기 <span>→</span>';
+      updateSubmitState();
     }
   });
+  updateSubmitState();
 })();
