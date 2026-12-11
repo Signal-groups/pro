@@ -85,7 +85,6 @@
       campaign: '메디케어 컨설턴트 모집',
       campaignStyle: '메디케어 컨설턴트 모집 상세페이지',
       memo: '🚑 [메디케어 접수] 메디케어 컨설턴트 지원',
-      message: '🚑 [메디케어 접수] 메디케어 컨설턴트 지원',
       extra_email: EXTRA_EMAILS,
       privacy_agreed: true,
       request_type: 'recruit',
