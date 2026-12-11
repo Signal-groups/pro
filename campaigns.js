@@ -1,4 +1,5 @@
 window.SIGNAL_AD_CAMPAIGNS = [
+  { id:'medicare-consultant', publicPath:'medicare-consultant/', title:'메디케어 컨설턴트 모집', project:'메디케어', purpose:'리쿠르팅', owner:'공용', channel:'랜딩페이지', type:'메디케어 컨설턴트', path:'medicare-consultant/index.html', sourceCode:'COMMON-RECRUIT-LANDING-001', status:'신규 배포' },
   { id:'carrot-wonju', shortId:'bjw-04', title:'원주 보험 무료점검', project:'시그널', purpose:'DB생성', owner:'배진우', channel:'당근', type:'상담신청', path:'carrotwj/index.html', sourceCode:'BJW-CARROT-WONJU-001', status:'중앙연결' },
   { id:'carrot-wonju-special', shortId:'bjw-05', title:'원주 특별 광고안', project:'시그널', purpose:'DB생성', owner:'배진우', channel:'당근', type:'상담신청', path:'carrotwj/도둑/index.html', sourceCode:'BJW-CARROT-WONJU-002', status:'중앙연결' },
   { id:'carrot-icheon', shortId:'pjw-02', title:'이천 보험 무료점검', project:'시그널', purpose:'DB생성', owner:'박주완', channel:'당근', type:'상담신청', path:'당근광고/이천/index.html', sourceCode:'PJW-CARROT-ICHEON-001', status:'중앙연결' },
