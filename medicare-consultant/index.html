@@ -42,12 +42,23 @@
           <button class="submit-button" type="submit" disabled aria-disabled="true">정보 동의 후 지원하기 <span>›</span></button>
           <p class="form-status" role="status" aria-live="polite"></p>
           <p class="form-note">※ 지원금과 활동 조건, 업무 범위는 면접 및 위촉 과정에서 상세히 안내합니다.</p>
+          <div class="direct-inquiry">
+            <p>지원 전 궁금한 점이 있으신가요?</p>
+            <div>
+              <a class="inquiry-call" href="tel:01034302565"><b>전화 문의</b><small>010-3430-2565</small></a>
+              <a class="inquiry-kakao" href="https://open.kakao.com/o/s4lMEawg" target="_blank" rel="noopener noreferrer"><b>카카오톡 문의</b><small>오픈채팅 바로가기</small></a>
+            </div>
+          </div>
         </form>
       </div>
     </section>
   </main>
   <footer><b>메타리치 시그널그룹 · 메디케어 컨설턴트</b><p>본 페이지는 메디케어 컨설턴트 모집 및 입사지원 안내를 위한 페이지입니다.</p></footer>
-  <a class="floating-apply" href="#apply" aria-label="지원서로 이동"><span>메디케어 컨설턴트</span><b>간편 지원하기 <i>›</i></b></a>
+  <nav class="contact-dock" aria-label="빠른 문의 및 지원">
+    <a class="dock-call" href="tel:01034302565" aria-label="010-3430-2565로 전화 문의"><span>☎</span><b>전화 문의</b></a>
+    <a class="dock-kakao" href="https://open.kakao.com/o/s4lMEawg" target="_blank" rel="noopener noreferrer"><span>●</span><b>카카오톡 문의</b></a>
+    <a class="dock-apply" href="#apply"><span>메디케어 컨설턴트</span><b>간편 지원하기 ›</b></a>
+  </nav>
   <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle"><div class="modal-card"><h2 id="privacyTitle">개인정보 수집 및 이용 안내</h2><p><b>수집 항목</b> 이름, 연락처</p><p><b>수집 목적</b> 메디케어 컨설턴트 입사지원 확인 및 채용 안내</p><p><b>보유 기간</b> 채용 절차 종료 후 지체 없이 파기하며, 관계 법령에 따라 보관이 필요한 경우 해당 기간 동안 보관합니다.</p><p>동의를 거부할 수 있으나 지원 접수가 제한될 수 있습니다.</p><button type="button" id="privacyClose">확인</button></div></div>
   <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle"><div class="modal-card success-card"><span>✓</span><h2 id="successTitle">지원이 접수되었습니다.</h2><p>담당자가 신청 내용을 확인한 뒤 순차적으로 안내드리겠습니다.</p><button type="button" id="successClose">확인</button></div></div>
   <script src="./app.js"></script>
