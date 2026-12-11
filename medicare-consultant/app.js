@@ -84,6 +84,8 @@
       position: '메디케어 컨설턴트',
       campaign: '메디케어 컨설턴트 모집',
       campaignStyle: '메디케어 컨설턴트 모집 상세페이지',
+      memo: '🚑 [메디케어 접수] 메디케어 컨설턴트 지원',
+      message: '🚑 [메디케어 접수] 메디케어 컨설턴트 지원',
       extra_email: EXTRA_EMAILS,
       privacy_agreed: true,
       request_type: 'recruit',
@@ -92,7 +94,7 @@
       landing_url: location.href,
       referrer: document.referrer,
       brand: '메타리치 시그널그룹',
-      telegramTitle: '[배진우 메디케어 컨설턴트] 신규 입사지원',
+      telegramTitle: '🚑 [메디케어 접수] 신규 입사지원',
       timestamp: new Date().toLocaleString('ko-KR')
     };
 
