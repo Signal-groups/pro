@@ -1,4 +1,8 @@
+.git
 .git/
+.wrangler
+.wrangler/
+tmp/
 operations/
 tools/
 templates/
