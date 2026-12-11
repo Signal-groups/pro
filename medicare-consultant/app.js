@@ -2,7 +2,8 @@
   'use strict';
 
   const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxSI6a82YhBdLoE3lekYihAt2B-MU0bwFUQM5qOb9Lwn8IquOjpa2sdn9SahPjkEics/exec';
-  const SOURCE_CODE = 'COMMON-RECRUIT-LANDING-001';
+  const SOURCE_CODE = 'BJW-RECRUIT-001';
+  const EXTRA_EMAILS = 'jw20371035@gmail.com, jinwoo8506@gmail.com, kye1004s7@gmail.com';
   const form = document.getElementById('leadForm');
   const phone = form.elements.phone;
   const status = form.querySelector('.form-status');
@@ -64,12 +65,13 @@
       platform: query.get('source') || query.get('utm_source') || 'website',
       campaign_code: query.get('campaign') || query.get('utm_campaign') || 'medicare-consultant-2026',
       content_code: query.get('utm_content') || '메디케어 컨설턴트 모집',
+      name: customerName,
       customer_name: customerName,
       phone: phoneNumber,
-      region: String(values.get('region') || '').trim() || '미입력',
-      ad_region: String(values.get('region') || '').trim() || '미입력',
-      experience: String(values.get('experience') || '미입력'),
-      memo: String(values.get('memo') || '').trim(),
+      position: '메디케어 컨설턴트',
+      campaign: '메디케어 컨설턴트 모집',
+      campaignStyle: '메디케어 컨설턴트 모집 상세페이지',
+      extra_email: EXTRA_EMAILS,
       privacy_agreed: true,
       request_type: 'recruit',
       consultation_type: '메디케어 컨설턴트 입사지원',
@@ -77,7 +79,8 @@
       landing_url: location.href,
       referrer: document.referrer,
       brand: '메타리치 시그널그룹',
-      telegramTitle: '[메디케어 컨설턴트] 신규 입사지원'
+      telegramTitle: '[배진우 메디케어 컨설턴트] 신규 입사지원',
+      timestamp: new Date().toLocaleString('ko-KR')
     };
 
     try {

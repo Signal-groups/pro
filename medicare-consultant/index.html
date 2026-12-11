@@ -38,11 +38,6 @@
             <label>이름 <em>*</em><input name="customer_name" autocomplete="name" maxlength="30" required placeholder="이름을 입력해 주세요"></label>
             <label>연락처 <em>*</em><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="13" required placeholder="010-0000-0000"></label>
           </div>
-          <div class="field-row">
-            <label>희망 활동 지역<input name="region" maxlength="40" placeholder="예: 서울 강남"></label>
-            <label>관련 경험<select name="experience"><option value="미입력">선택해 주세요</option><option>신입</option><option>보험 상담 경험</option><option>병원·의료 서비스 경험</option><option>고객 상담 경험</option><option>기타 경력</option></select></label>
-          </div>
-          <label>문의 또는 자기소개<textarea name="memo" maxlength="500" placeholder="궁금한 점이나 간단한 소개를 남겨주세요. (선택)"></textarea></label>
           <label class="privacy-check"><input type="checkbox" name="privacy" required><span>채용 안내를 위한 개인정보 수집·이용에 동의합니다. <button type="button" id="privacyOpen">내용 보기</button></span></label>
           <button class="submit-button" type="submit">지금 바로 지원하기 <span>›</span></button>
           <p class="form-status" role="status" aria-live="polite"></p>
@@ -53,7 +48,7 @@
   </main>
   <footer><b>메타리치 시그널그룹 · 메디케어 컨설턴트</b><p>본 페이지는 메디케어 컨설턴트 모집 및 입사지원 안내를 위한 페이지입니다.</p></footer>
   <a class="floating-apply" href="#apply" aria-label="지원서로 이동"><span>메디케어 컨설턴트</span><b>간편 지원하기 <i>›</i></b></a>
-  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle"><div class="modal-card"><h2 id="privacyTitle">개인정보 수집 및 이용 안내</h2><p><b>수집 항목</b> 이름, 연락처, 희망 활동 지역, 관련 경험, 문의 내용</p><p><b>수집 목적</b> 메디케어 컨설턴트 입사지원 확인 및 채용 안내</p><p><b>보유 기간</b> 채용 절차 종료 후 지체 없이 파기하며, 관계 법령에 따라 보관이 필요한 경우 해당 기간 동안 보관합니다.</p><p>동의를 거부할 수 있으나 지원 접수가 제한될 수 있습니다.</p><button type="button" id="privacyClose">확인</button></div></div>
+  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle"><div class="modal-card"><h2 id="privacyTitle">개인정보 수집 및 이용 안내</h2><p><b>수집 항목</b> 이름, 연락처</p><p><b>수집 목적</b> 메디케어 컨설턴트 입사지원 확인 및 채용 안내</p><p><b>보유 기간</b> 채용 절차 종료 후 지체 없이 파기하며, 관계 법령에 따라 보관이 필요한 경우 해당 기간 동안 보관합니다.</p><p>동의를 거부할 수 있으나 지원 접수가 제한될 수 있습니다.</p><button type="button" id="privacyClose">확인</button></div></div>
   <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle"><div class="modal-card success-card"><span>✓</span><h2 id="successTitle">지원이 접수되었습니다.</h2><p>담당자가 신청 내용을 확인한 뒤 순차적으로 안내드리겠습니다.</p><button type="button" id="successClose">확인</button></div></div>
   <script src="./app.js"></script>
 </body>
